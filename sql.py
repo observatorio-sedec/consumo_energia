@@ -1,6 +1,6 @@
 from etl import df_consumidores, df_setor_industrial
 import psycopg2
-from conexão import conexao
+from conexao import conexao
 
 def executar_sql():
     
