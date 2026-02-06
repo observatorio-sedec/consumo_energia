@@ -78,7 +78,7 @@ def executar_sql():
     '''
 
     try:
-        for idx, i in df_consumidores.iterrows():
+        for i in df_consumidores.iter_rows(named=True):
             dados = (
                 i['DataExcel'],
                 i['UF'],
@@ -103,7 +103,7 @@ def executar_sql():
     '''
 
     try:
-        for idx, i in df_setor_industrial.iterrows():
+        for i in df_setor_industrial.iter_rows(named=True):
             dados = (
                 i['DataExcel'],
                 i['SetorIndustrial'],

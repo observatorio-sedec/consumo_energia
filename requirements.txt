@@ -1,4 +1,5 @@
-pandas
+polars
+fastexcel
 requests
 openpyxl
 psycopg2-binary
